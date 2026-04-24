@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Shield, Lock, Eye, Wifi, Key, AlertTriangle, CheckCircle, ShieldCheck, ShieldAlert, ShieldX } from 'lucide-react';
+import { Shield, Lock, Eye, Wifi, Key, AlertTriangle, ShieldCheck, ShieldAlert, ShieldX } from 'lucide-react';
 import InputCard from '../common/InputCard';
 import TipCard from '../common/TipCard';
 import ProgressBar from '../common/ProgressBar';
@@ -57,13 +57,13 @@ const InternetRiskIndex = () => {
     return "Very Strong";
   };
 
-  const getPasswordStrengthColor = () => {
-    if (passwordStrength < 30) return "red";
-    if (passwordStrength < 50) return "orange";
-    if (passwordStrength < 70) return "yellow";
-    if (passwordStrength < 90) return "blue";
-    return "green";
-  };
+  // const getPasswordStrengthColor = () => {
+  //   if (passwordStrength < 30) return "red";
+  //   if (passwordStrength < 50) return "orange";
+  //   if (passwordStrength < 70) return "yellow";
+  //   if (passwordStrength < 90) return "blue";
+  //   return "green";
+  // };
 
   const RiskIcon = riskLevel.icon || Shield;
 

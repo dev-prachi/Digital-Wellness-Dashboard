@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { 
   TrendingUp, Battery, Bell, FolderOpen, Shield, Brain,
-  Menu, X, Home, Settings, HelpCircle
+  Menu, X
 } from 'lucide-react';
 import MobileDataForecast from './components/tools/MobileDataForecast';
 import BatteryHealthPredictor from './components/tools/BatteryHealthPredictor';

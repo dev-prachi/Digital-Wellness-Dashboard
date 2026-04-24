@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Bell, AlertCircle, Trash2, Plus, TrendingUp, Clock, Moon, Sun, BarChart2 } from 'lucide-react';
+import { Bell, Trash2, Plus, TrendingUp, Moon, BarChart2 } from 'lucide-react';
 import InputCard from '../common/InputCard';
 import TipCard from '../common/TipCard';
 import { motion, AnimatePresence } from 'framer-motion';

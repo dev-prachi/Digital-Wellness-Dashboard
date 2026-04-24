@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Brain, Moon, Sun, Clock, TrendingUp, Zap, ThumbsUp, Coffee, Battery, Activity } from 'lucide-react';
+import { Brain, Moon, Sun, TrendingUp, Zap, ThumbsUp, Coffee, Battery, Activity } from 'lucide-react';
 import InputCard from '../common/InputCard';
 import TipCard from '../common/TipCard';
 import ProgressBar from '../common/ProgressBar';

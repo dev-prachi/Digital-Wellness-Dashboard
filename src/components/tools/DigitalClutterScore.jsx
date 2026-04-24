@@ -1,8 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { 
-  FolderOpen, Download, Bookmark, LayoutGrid, RefreshCw, 
-  Sparkles, Trash2, CheckCircle, AlertTriangle, XCircle,
-  TrendingUp, Clock
+  FolderOpen, Download, Bookmark, LayoutGrid, 
+  Sparkles, CheckCircle, AlertTriangle
 } from 'lucide-react';
 import InputCard from '../common/InputCard';
 import TipCard from '../common/TipCard';
